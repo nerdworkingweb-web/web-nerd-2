@@ -1,0 +1,21 @@
+{
+  "name": "Nerdworking",
+  "tagline": "Conectamos tecnología, negocios y personas para acelerar la transformación digital de Latinoamérica.",
+  "description": "Nerdworking es el principal medio B2B de tecnología de Latinoamérica. Conectamos ejecutivos, empresas tecnológicas y tomadores de decisión a través de contenido, podcast y oportunidades comerciales.",
+  "url": "https://nerdworking.com",
+  "email": "contacto@nerdworking.com",
+  "linkedin": "https://linkedin.com/company/nerdworking",
+  "youtube": "https://youtube.com/@nerdworking",
+  "youtubeChannelId": "",
+  "founder": {
+    "name": "Manuel Vargas",
+    "role": "Fundador & CEO",
+    "bio": "Emprendedor y comunicador apasionado por conectar tecnología con negocios en Latinoamérica. Con más de una década de experiencia en medios B2B y transformación digital, Manuel fundó Nerdworking con la visión de crear el espacio de referencia donde ejecutivos y empresas tecnológicas se encuentren, aprendan y generen oportunidades.",
+    "linkedin": "https://linkedin.com/in/manuelvargas"
+  },
+  "about": {
+    "history": "Nerdworking nació de la convicción de que Latinoamérica necesitaba un medio especializado que hablara el idioma de los ejecutivos de tecnología y los líderes de negocio. Lo que comenzó como un podcast se transformó en una plataforma integral que conecta, informa y genera oportunidades comerciales B2B.",
+    "purpose": "Ser el puente entre la innovación tecnológica y la toma de decisiones estratégicas en las empresas de Latinoamérica, facilitando conexiones de alto valor entre tomadores de decisión y empresas tecnológicas.",
+    "vision": "Convertirnos en la referencia indiscutible de tecnología y negocios en Latinoamérica, donde cada CIO, CTO y CEO encuentre el contenido, las conexiones y las oportunidades que necesita para liderar la transformación digital de su organización."
+  }
+}
